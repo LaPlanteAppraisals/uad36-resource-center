@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UAD 3.6 Agent Resource Center | LaPlante Appraisals</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Everything Arizona real estate agents need to know about UAD 3.6, the new appraisal report format mandatory November 2, 2026. Readiness quiz, prep packet builder, and FAQ from LaPlante Appraisals.">
+<style>
+:root{
+  --ink:#0a0a08;--ink-s:#55554e;--gold:#9a9559;--gold-h:#817c3e;
+  --gold-f:rgba(154,149,89,.07);--surf:#faf9f6;--surf-a:#f0efe8;
+  --card:#fff;--bdr:rgba(10,10,8,.09);--yes:#5a8a5a;--yes-f:rgba(90,138,90,.08);
+  --no:#9a5a5a;--no-f:rgba(154,90,90,.06);
+  --ff:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --fs:Georgia,"Iowan Old Style","Palatino Linotype",serif;
+}
+@media(prefers-color-scheme:dark){:root{
+  --ink:#e4e3dc;--ink-s:#9a998e;--gold:#b8b37a;--gold-h:#ccc78e;
+  --gold-f:rgba(184,179,122,.07);--surf:#141412;--surf-a:#1c1c18;
+  --card:#222220;--bdr:rgba(228,227,220,.08);--yes:#7aaa7a;--yes-f:rgba(122,170,122,.1);
+  --no:#ba7a7a;--no-f:rgba(186,122,122,.08);
+}}
+:root[data-theme="dark"]{
+  --ink:#e4e3dc;--ink-s:#9a998e;--gold:#b8b37a;--gold-h:#ccc78e;
+  --gold-f:rgba(184,179,122,.07);--surf:#141412;--surf-a:#1c1c18;
+  --card:#222220;--bdr:rgba(228,227,220,.08);--yes:#7aaa7a;--yes-f:rgba(122,170,122,.1);
+  --no:#ba7a7a;--no-f:rgba(186,122,122,.08);
+}
+:root[data-theme="light"]{
+  --ink:#0a0a08;--ink-s:#55554e;--gold:#9a9559;--gold-h:#817c3e;
+  --gold-f:rgba(154,149,89,.07);--surf:#faf9f6;--surf-a:#f0efe8;
+  --card:#fff;--bdr:rgba(10,10,8,.09);--yes:#5a8a5a;--yes-f:rgba(90,138,90,.08);
+  --no:#9a5a5a;--no-f:rgba(154,90,90,.06);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--fs);font-size:17px;line-height:1.65;color:var(--ink);background:var(--surf)}
+img,svg{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--ff);line-height:1.18;text-wrap:balance}
+input[type="checkbox"]{accent-color:var(--gold)}
+::selection{background:var(--gold);color:#fff}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 0;transition:background .35s,box-shadow .35s,padding .3s}
+.nav.scrolled{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.06);padding:10px 0}
+.nav-inner{display:flex;align-items:center;gap:14px;max-width:920px;margin:0 auto;padding:0 24px}
+.nav-logo{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.nav-logo svg{height:26px;width:auto}
+.nav-logo-text{font-family:var(--ff);font-size:14px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.nav-logo-text span{color:var(--gold)}
+.logo-roof{fill:var(--gold)}.logo-la{fill:#fff;transition:fill .3s}
+.nav.scrolled .logo-la{fill:var(--ink)}
+.nav-links{display:flex;gap:4px;margin-left:auto}
+.nav-link{font-family:var(--ff);font-size:12.5px;font-weight:500;padding:5px 8px;border-radius:3px;color:rgba(255,255,255,.7);transition:color .25s,background .25s;white-space:nowrap}
+.nav.scrolled .nav-link{color:var(--ink-s)}
+.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.1)}
+.nav.scrolled .nav-link:hover,.nav.scrolled .nav-link.active{color:var(--ink);background:var(--gold-f)}
+.nav-phone{font-family:var(--ff);font-size:12.5px;font-weight:600;color:var(--gold);padding:5px 12px;border:1.5px solid rgba(154,149,89,.5);border-radius:3px;white-space:nowrap;transition:all .25s}
+.nav-phone:hover{background:var(--gold);color:#0a0a08;border-color:var(--gold)}
+.nav-toggle{display:none;flex-direction:column;gap:4px;padding:6px}
+.nav-toggle span{display:block;width:18px;height:2px;background:#fff;transition:background .3s}
+.nav.scrolled .nav-toggle span{background:var(--ink)}
+@media(max-width:768px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--card);padding:12px 24px;box-shadow:0 4px 12px rgba(0,0,0,.1);border-top:1px solid var(--bdr)}
+  .nav-links.open{display:flex}
+  .nav-links .nav-link{color:var(--ink-s);padding:10px 0}
+  .nav-toggle{display:flex}
+}
+
+/* HERO */
+.hero{background:#0a0a08;color:#e4e3dc;padding:120px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:480px;height:380px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 128'%3E%3Cpath d='M80 0L160 64L144 64L80 16L16 64L0 64Z' fill='%239a9559'/%3E%3Cpath d='M144 64L160 64L160 128L120 128L120 112L144 112Z' fill='%239a9559'/%3E%3Cpath d='M0 56L20 56L20 112L56 112L56 128L0 128Z' fill='%239a9559'/%3E%3Cpath d='M80 60L128 128L108 128L80 84L52 128L32 128Z' fill='%239a9559'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;opacity:.04;pointer-events:none}
+.hero-eyebrow{font-family:var(--ff);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.hero h1{font-size:clamp(30px,5vw,48px);font-weight:800;letter-spacing:-.025em;margin-bottom:16px;color:#f0efe8}
+.hero-sub{font-size:17px;line-height:1.6;color:rgba(228,227,220,.7);max-width:580px;margin-bottom:12px}
+.hero-note{font-family:var(--ff);font-size:13px;color:rgba(228,227,220,.4);margin-bottom:32px}
+.hero-note strong{color:var(--gold);font-weight:600}
+.hero-row{display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.hero-content{flex:1;min-width:300px}
+.hero-countdown{text-align:center;flex-shrink:0}
+.cd-num{font-family:var(--ff);font-size:clamp(56px,9vw,84px);font-weight:900;color:var(--gold);line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.cd-label{font-family:var(--ff);font-size:12px;color:rgba(228,227,220,.45);text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+
+/* BUTTONS */
+.btn{font-family:var(--ff);font-size:14px;font-weight:600;padding:12px 22px;border-radius:3px;transition:background .2s,color .2s,border-color .2s,transform .15s;display:inline-flex;align-items:center;gap:8px;line-height:1.3}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--gold);color:#0a0a08}.btn-gold:hover{background:var(--gold-h)}
+.btn-out{border:1.5px solid rgba(154,149,89,.45);color:rgba(228,227,220,.8)}.btn-out:hover{border-color:var(--gold);color:var(--gold)}
+.btn-g{background:var(--gold);color:#0a0a08}.btn-g:hover{background:var(--gold-h)}
+.btn-o{border:1.5px solid var(--gold);color:var(--gold)}.btn-o:hover{background:var(--gold-f)}
+
+/* SECTIONS */
+.sec{padding:72px 0}
+.sec-a{background:var(--surf-a)}
+.sec-d{background:#0a0a08;color:#e4e3dc}
+.sec-label{font-family:var(--ff);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.sec h2{font-size:clamp(24px,3.5vw,34px);font-weight:800;letter-spacing:-.02em;margin-bottom:10px}
+.sec-intro{color:var(--ink-s);font-size:16px;max-width:620px;margin-bottom:32px;line-height:1.6}
+.sec-d .sec-intro{color:rgba(228,227,220,.55)}
+
+/* CARDS GRID */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.ccard{background:var(--card);border:1px solid var(--bdr);border-radius:4px;padding:26px 22px;transition:box-shadow .25s,transform .2s}
+.ccard:hover{box-shadow:0 4px 16px rgba(0,0,0,.05);transform:translateY(-2px)}
+.ccard h3{font-size:17px;font-weight:700;margin-bottom:8px}
+.ccard p{color:var(--ink-s);font-size:15px;line-height:1.6}
+
+/* REPORT COMPARISON */
+.cmp-tabs{display:flex;gap:0;margin-bottom:24px;border:1px solid var(--bdr);border-radius:4px;overflow:hidden;max-width:400px}
+.cmp-tab{flex:1;font-family:var(--ff);font-size:13px;font-weight:600;padding:10px 16px;text-align:center;transition:all .2s;background:var(--card)}
+.cmp-tab.active{background:var(--gold);color:#0a0a08}
+.cmp-tab:not(.active):hover{background:var(--gold-f)}
+.cmp-panel{display:none;border:1px solid var(--bdr);border-radius:4px;padding:28px 24px;background:var(--card)}
+.cmp-panel.active{display:block;animation:fadeC .3s ease}
+@keyframes fadeC{from{opacity:0}to{opacity:1}}
+.cmp-title{font-family:var(--ff);font-size:15px;font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.cmp-title .tag{font-size:10px;font-weight:700;padding:3px 8px;border-radius:2px;text-transform:uppercase;letter-spacing:.06em}
+.tag-old{background:var(--no-f);color:var(--no)}
+.tag-new{background:var(--yes-f);color:var(--yes)}
+.cmp-rows{display:flex;flex-direction:column;gap:6px}
+.cmp-row{font-family:var(--ff);font-size:13px;padding:8px 12px;border-radius:3px;border-left:3px solid var(--bdr);background:var(--surf);display:flex;align-items:center;gap:8px}
+.cmp-row.hl{border-left-color:var(--gold);background:var(--gold-f)}
+.cmp-row .new-badge{font-size:10px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.05em;margin-left:auto;flex-shrink:0}
+.cmp-note{font-family:var(--ff);font-size:12px;color:var(--ink-s);margin-top:14px;font-style:italic}
+
+/* QUIZ */
+.qbox{background:var(--card);border:1px solid var(--bdr);border-radius:4px;max-width:640px;overflow:hidden}
+.qprog{height:3px;background:var(--bdr)}.qprog-fill{height:100%;background:var(--gold);transition:width .4s ease}
+.qbody{padding:30px 26px}
+.qq-num{font-family:var(--ff);font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
+.qq{font-family:var(--ff);font-size:18px;font-weight:700;margin-bottom:22px;line-height:1.35}
+.qopts{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+.qopt{font-family:var(--ff);font-size:14px;text-align:left;padding:13px 15px;border:1.5px solid var(--bdr);border-radius:4px;transition:border-color .2s,background .2s;line-height:1.45}
+.qopt:hover:not(:disabled){border-color:var(--gold);background:var(--gold-f)}
+.qopt:disabled{cursor:default;opacity:.85}
+.qopt.sel{border-color:var(--gold);background:var(--gold-f)}
+.qopt.best{border-color:var(--yes);background:var(--yes-f)}
+.qtip{font-size:13.5px;color:var(--ink-s);padding:12px 14px;background:var(--gold-f);border-radius:4px;margin-bottom:18px;line-height:1.55;display:none;font-family:var(--ff)}
+.qtip.show{display:block}
+.qnext{display:none}.qnext.show{display:inline-flex}
+.qresult{text-align:center;padding:36px 24px}
+.qscore{font-family:var(--ff);font-size:56px;font-weight:900;color:var(--gold);line-height:1}
+.qscore-pct{font-family:var(--ff);font-size:13px;color:var(--ink-s);margin-bottom:20px}
+.qgrade{font-family:var(--ff);font-size:20px;font-weight:700;margin-bottom:10px}
+.qrec{color:var(--ink-s);font-size:14.5px;max-width:480px;margin:0 auto 12px;line-height:1.6;font-family:var(--ff)}
+.qgaps{text-align:left;max-width:440px;margin:0 auto 24px;font-family:var(--ff);font-size:13.5px}
+.qgaps li{color:var(--ink-s);margin-bottom:6px;line-height:1.45}
+.qrestart{font-family:var(--ff);font-size:13px;color:var(--ink-s);text-decoration:underline;cursor:pointer;margin-top:8px;display:inline-block}
+.qrestart:hover{color:var(--ink)}
+
+/* PREP PACKET BUILDER */
+.pp-intro{font-family:var(--ff);font-size:14px;color:var(--ink-s);margin-bottom:20px}
+.pp-features{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.pp-feat{font-family:var(--ff);font-size:13px;font-weight:500;padding:8px 14px;border:1.5px solid var(--bdr);border-radius:3px;transition:all .2s;cursor:pointer;user-select:none}
+.pp-feat:hover{border-color:var(--gold)}
+.pp-feat.on{background:var(--gold);color:#0a0a08;border-color:var(--gold)}
+.pp-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--bdr)}
+.pp-count{font-family:var(--ff);font-size:14px;color:var(--ink-s)}.pp-count strong{color:var(--gold)}
+.pp-actions{display:flex;gap:8px}
+.pp-print{font-family:var(--ff);font-size:12px;font-weight:600;color:var(--gold);padding:5px 12px;border:1.5px solid var(--gold);border-radius:3px;transition:background .2s}
+.pp-print:hover{background:var(--gold-f)}
+.ck-group{margin-bottom:24px}
+.ck-title{font-family:var(--ff);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);padding-bottom:8px;border-bottom:1px solid var(--bdr);margin-bottom:10px}
+.ck-item{display:flex;align-items:flex-start;gap:10px;padding:7px 0}
+.ck-item input{margin-top:3px;width:15px;height:15px;flex-shrink:0;cursor:pointer}
+.ck-item label{font-family:var(--ff);font-size:14px;color:var(--ink);cursor:pointer;line-height:1.45}
+.ck-item.done label{color:var(--ink-s);text-decoration:line-through}
+.cond-group{display:none}.cond-group.vis{display:block;animation:fadeC .3s ease}
+
+/* AZ EXAMPLES */
+.az-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.az-card{background:var(--card);border:1px solid var(--bdr);border-radius:4px;padding:22px 20px}
+.az-card h4{font-size:15px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.az-card h4 .az-icon{color:var(--gold);font-size:16px;flex-shrink:0}
+.az-card p{color:var(--ink-s);font-size:13.5px;line-height:1.55}
+
+/* FAQ */
+.faq-list{max-width:700px}
+.faq-item{border-bottom:1px solid var(--bdr)}
+.faq-q{font-family:var(--ff);font-size:15.5px;font-weight:600;width:100%;text-align:left;padding:16px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;line-height:1.4}
+.faq-icon{font-family:var(--ff);font-size:18px;font-weight:300;color:var(--gold);flex-shrink:0;transition:transform .3s}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-item.open .faq-a{max-height:500px}
+.faq-a-inner{padding:0 0 16px;color:var(--ink-s);font-size:15px;line-height:1.65}
+
+/* ABOUT */
+.about-layout{display:flex;gap:32px;flex-wrap:wrap}
+.about-bio{flex:1;min-width:280px}
+.about-name{font-family:var(--ff);font-size:22px;font-weight:800;margin-bottom:4px}
+.about-title{font-family:var(--ff);font-size:13px;color:var(--gold);font-weight:600;margin-bottom:16px;line-height:1.5}
+.about-evidence{list-style:none;padding:0;margin:0 0 20px}
+.about-evidence li{font-family:var(--ff);font-size:14px;color:var(--ink);padding:6px 0;padding-left:18px;position:relative;line-height:1.5}
+.about-evidence li::before{content:'';position:absolute;left:0;top:12px;width:8px;height:8px;border-radius:50%;background:var(--gold-f);border:2px solid var(--gold)}
+.about-text{color:var(--ink-s);font-size:15px;line-height:1.65}
+.about-sidebar{width:260px;flex-shrink:0}
+.about-card{background:var(--card);border:1px solid var(--bdr);border-radius:4px;padding:24px 20px;text-align:center}
+.about-card-label{font-family:var(--ff);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);margin-bottom:12px}
+.about-card-action{font-family:var(--ff);font-size:14px;font-weight:600;margin-bottom:6px}
+.about-card-action a{color:var(--gold)}
+.about-card-action a:hover{text-decoration:underline}
+.about-card-note{font-family:var(--ff);font-size:12px;color:var(--ink-s);line-height:1.45;margin-top:12px}
+
+/* CTA */
+.cta-sec{text-align:center;padding:80px 0}
+.cta-sec h2{color:#f0efe8;margin-bottom:8px}
+.cta-sec .sec-intro{margin:0 auto 28px;text-align:center}
+.cta-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.cta-share{margin-top:16px}
+.cta-share button{font-family:var(--ff);font-size:12px;color:rgba(228,227,220,.4);padding:6px 14px;border:1px solid rgba(228,227,220,.12);border-radius:3px;transition:all .2s}
+.cta-share button:hover{color:var(--gold);border-color:rgba(154,149,89,.4)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);font-family:var(--ff);font-size:13px;font-weight:600;background:var(--gold);color:#0a0a08;padding:10px 20px;border-radius:4px;opacity:0;transition:all .3s;pointer-events:none;z-index:200}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* FOOTER */
+footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family:var(--ff);font-size:12px}
+.ft-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.ft-inner a{color:rgba(228,227,220,.5);transition:color .2s}.ft-inner a:hover{color:var(--gold)}
+.ft-social{display:flex;gap:16px}
+.ft-updated{color:rgba(228,227,220,.25);font-size:11px}
+
+/* PRINT */
+.print-hdr{display:none}
+@media print{
+  .nav,.hero,#changes,#comparison,#quiz,#arizona,#faq,#about,.cta-sec,footer{display:none!important}
+  body{background:#fff;color:#000;font-size:12px}
+  .sec{padding:0}.sec-a{background:#fff}
+  .print-hdr{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:2px solid #9a9559;margin-bottom:16px}
+  .print-hdr h2{font-size:15px;flex:1}.print-hdr .ph-r{font-size:10px;color:#666;text-align:right}
+  .pp-features,.pp-bar,.sec-label,.sec-intro,.pp-intro,.pp-actions{display:none!important}
+  .cond-group.vis{display:block!important}
+  .ck-title{font-size:10px;color:#9a9559}
+  .ck-item label{font-size:11px;text-decoration:none!important;color:#000!important}
+}
+
+/* RESPONSIVE */
+@media(max-width:640px){
+  .hero{padding:100px 0 56px}
+  .hero-row{flex-direction:column-reverse;gap:20px}
+  .hero-ctas{flex-direction:column}
+  .hero-ctas .btn{text-align:center;justify-content:center}
+  .sec{padding:52px 0}
+  .qbody{padding:22px 18px}
+  .about-sidebar{width:100%}
+  .az-grid{grid-template-columns:1fr}
+}
+
+/* ANIMATIONS */
+@media(prefers-reduced-motion:no-preference){
+  .hero-eyebrow,.hero h1,.hero-sub,.hero-note,.hero-ctas,.hero-countdown{
+    opacity:0;animation:riseIn .55s ease forwards}
+  .hero h1{animation-delay:.08s}.hero-sub{animation-delay:.16s}
+  .hero-note{animation-delay:.22s}.hero-ctas{animation-delay:.28s}
+  .hero-countdown{animation-delay:.18s}
+}
+@keyframes riseIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="https://www.laplanteappraisals.com" class="nav-logo" target="_blank" rel="noopener">
+      <svg viewBox="0 0 160 128" xmlns="http://www.w3.org/2000/svg" aria-label="LaPlante Appraisals">
+        <path class="logo-roof" d="M80 0 L160 64 L144 64 L80 16 L16 64 L0 64Z"/>
+        <path class="logo-roof" d="M144 64 L160 64 L160 128 L120 128 L120 112 L144 112Z"/>
+        <path class="logo-la" d="M0 56 L20 56 L20 112 L56 112 L56 128 L0 128Z"/>
+        <path class="logo-la" d="M80 60 L128 128 L108 128 L80 84 L52 128 L32 128Z"/>
+      </svg>
+      <div class="nav-logo-text">LaPlante <span>Appraisals</span></div>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+      <a class="nav-link" href="#changes">What's Changing</a>
+      <a class="nav-link" href="#quiz">Readiness Quiz</a>
+      <a class="nav-link" href="#prep">Prep Packet</a>
+      <a class="nav-link" href="#arizona">Arizona Guide</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+    </div>
+    <a href="tel:6232959390" class="nav-phone">623-295-9390</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="hero-eyebrow">Free Resource &middot; LaPlante Appraisals &middot; Arizona</p>
+    <div class="hero-row">
+      <div class="hero-content">
+        <h1>Prepare Your Listings for the New Appraisal Report.</h1>
+        <p class="hero-sub">Starting November 2, 2026, appraisal reports submitted for Fannie Mae and Freddie Mac loans must use UAD 3.6. Learn what information appraisers will need, what your seller should prepare, and how to reduce last-minute questions.</p>
+        <p class="hero-note"><strong>Already in production:</strong> UAD 3.6 reports have been accepted since January 2026. The mandatory deadline is November 2, 2026.</p>
+        <div class="hero-ctas">
+          <a href="#prep" class="btn btn-gold">Build My Prep Packet</a>
+          <a href="mailto:laplanteappraisals@gmail.com?subject=UAD%203.6%20Brokerage%20Briefing%20Request&body=Hi%20Kari%2C%0A%0AI%27d%20like%20to%20learn%20about%20a%20UAD%203.6%20brokerage%20briefing%20for%20my%20office.%0A%0AName%3A%0ABrokerage%3A%0ABest%20contact%20number%3A" class="btn btn-out">Request a Brokerage Briefing</a>
+        </div>
+      </div>
+      <div class="hero-countdown">
+        <div class="cd-num" id="cd-days">--</div>
+        <div class="cd-label">days until mandatory</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<!-- WHAT'S CHANGING -->
+<section class="sec" id="changes">
+  <div class="wrap">
+    <p class="sec-label">What's Changing</p>
+    <h2>Three things every listing agent should know.</h2>
+    <p class="sec-intro">UAD 3.6 isn't a minor update. It replaces every legacy appraisal form with a single, dynamic report &mdash; and it changes what information your appraiser needs from you.</p>
+    <div class="cgrid">
+      <div class="ccard">
+        <h3>A Completely New Report Format</h3>
+        <p>The 1004, 1073, 2055, and all legacy forms are being retired. They're replaced by a single dynamic report that adapts to property type &mdash; no more addenda. The layout is different but easier to read: everything organized by topic, more photos, clearer structure.</p>
+      </div>
+      <div class="ccard">
+        <h3>More Detailed Property Information</h3>
+        <p>The new report captures more structured information about improvements, condition, materials, energy features, site characteristics, and individual rooms. Much of this detail comes from your MLS listing and your direct communication with the appraiser.</p>
+      </div>
+      <div class="ccard">
+        <h3>Better Preparation Means Fewer Delays</h3>
+        <p>Appraisers may need information not consistently available in MLS &mdash; renovation dates, specific materials, system ages, accessory structure details, and energy features. Preparing these details before the inspection reduces follow-up questions and keeps your closing on track.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OLD vs NEW REPORT -->
+<section class="sec sec-a" id="comparison">
+  <div class="wrap">
+    <p class="sec-label">See the Difference</p>
+    <h2>Old report vs. new report.</h2>
+    <p class="sec-intro">The new UAD 3.6 report replaces the rigid 1004 layout with a flexible, topic-organized format. Here's what changes.</p>
+    <div class="cmp-tabs">
+      <button class="cmp-tab active" onclick="showCmp(0)">Legacy 1004</button>
+      <button class="cmp-tab" onclick="showCmp(1)">New URAR (UAD 3.6)</button>
+    </div>
+    <div class="cmp-panel active" id="cmp-0">
+      <div class="cmp-title">Legacy 1004 Form <span class="tag tag-old">Retiring Nov 2026</span></div>
+      <div class="cmp-rows">
+        <div class="cmp-row">Subject &mdash; basic property info, one line</div>
+        <div class="cmp-row">Contract &mdash; sale price, date, concessions</div>
+        <div class="cmp-row">Neighborhood &mdash; checkboxes and one-line descriptions</div>
+        <div class="cmp-row">Site &mdash; lot size, zoning, utilities</div>
+        <div class="cmp-row">Improvements &mdash; general description, single condition &amp; quality rating</div>
+        <div class="cmp-row">Sales Comparison Grid &mdash; 3 comps, line-item adjustments</div>
+        <div class="cmp-row">Reconciliation &mdash; brief narrative</div>
+        <div class="cmp-row" style="opacity:.6">+ Addenda: photos, maps, comments on separate pages</div>
+      </div>
+      <p class="cmp-note">Static PDF layout. Same form regardless of property type. Commentary often buried in addenda.</p>
+    </div>
+    <div class="cmp-panel" id="cmp-1">
+      <div class="cmp-title">New URAR &mdash; UAD 3.6 <span class="tag tag-new">Dynamic Format</span></div>
+      <div class="cmp-rows">
+        <div class="cmp-row hl">Summary Page &mdash; value, condition, quality, and effective date upfront <span class="new-badge">New</span></div>
+        <div class="cmp-row hl">Defects Requiring Action &mdash; structured table with cost-to-cure on page 1 <span class="new-badge">New</span></div>
+        <div class="cmp-row">Subject Property &mdash; detailed, structured data fields</div>
+        <div class="cmp-row hl">Site Characteristics &mdash; views, utilities, hazards, easements <span class="new-badge">Expanded</span></div>
+        <div class="cmp-row hl">Dwelling Exterior &mdash; materials, condition, photos inline <span class="new-badge">Expanded</span></div>
+        <div class="cmp-row hl">Unit Interior &mdash; room-by-room detail, materials, photos <span class="new-badge">New</span></div>
+        <div class="cmp-row hl">Improvements &amp; Renovations &mdash; dates, scope, permits <span class="new-badge">New</span></div>
+        <div class="cmp-row hl">Energy &amp; Green Features &mdash; solar, efficiency ratings <span class="new-badge">New</span></div>
+        <div class="cmp-row">Sales Comparison &mdash; with structured time adjustments</div>
+        <div class="cmp-row">Reconciliation &mdash; narrative + consolidated defects</div>
+      </div>
+      <p class="cmp-note">Dynamic format adapts to property type. All photos, exhibits, and commentary inline &mdash; no separate addenda. Sections for ADUs, outbuildings, and other features appear automatically when applicable.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec" id="quiz">
+  <div class="wrap">
+    <p class="sec-label">Self-Assessment</p>
+    <h2>How ready are your listings?</h2>
+    <p class="sec-intro">Five questions about your current listing practices. This isn't trivia &mdash; it's a practical check on how your workflow aligns with what UAD 3.6 requires.</p>
+    <div class="qbox" id="qbox">
+      <div class="qprog"><div class="qprog-fill" id="qpf"></div></div>
+      <div class="qbody" id="qbody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PREP PACKET BUILDER -->
+<section class="sec sec-a" id="prep">
+  <div class="wrap">
+    <div class="print-hdr">
+      <svg viewBox="0 0 160 128" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M80 0 L160 64 L144 64 L80 16 L16 64 L0 64Z" fill="#9a9559"/><path d="M144 64 L160 64 L160 128 L120 128 L120 112 L144 112Z" fill="#9a9559"/><path d="M0 56 L20 56 L20 112 L56 112 L56 128 L0 128Z" fill="#010101"/><path d="M80 60 L128 128 L108 128 L80 84 L52 128 L32 128Z" fill="#010101"/></svg>
+      <h2>Appraisal Prep Packet &mdash; LaPlante Appraisals</h2>
+      <div class="ph-r">www.laplanteappraisals.com<br>623-295-9390</div>
+    </div>
+    <p class="sec-label">Appraisal Prep Packet</p>
+    <h2>Build a prep packet for your listing.</h2>
+    <p class="sec-intro">Select the features that apply to your property. The checklist below will tailor itself to show exactly what information to gather from your seller and include in MLS.</p>
+    <p class="pp-intro">Select all that apply to your listing:</p>
+    <div class="pp-features" id="pp-feats"></div>
+    <div class="pp-bar">
+      <div class="pp-count"><strong id="pp-done">0</strong> of <span id="pp-total">0</span> items ready</div>
+      <div class="pp-actions">
+        <button class="pp-print" onclick="window.print()">Print Packet</button>
+      </div>
+    </div>
+    <div id="pp-checklist"></div>
+  </div>
+</section>
+
+<!-- ARIZONA GUIDE -->
+<section class="sec" id="arizona">
+  <div class="wrap">
+    <p class="sec-label">Arizona-Specific</p>
+    <h2>What to document in our market.</h2>
+    <p class="sec-intro">These property scenarios are common in Maricopa, Pinal, Apache, and Navajo Counties. Here's what your appraiser will need documented under UAD 3.6.</p>
+    <div class="az-grid">
+      <div class="az-card">
+        <h4><span class="az-icon">&#9670;</span> Scottsdale &amp; Major Remodels</h4>
+        <p>When the effective age differs substantially from the year built due to extensive renovation, document the scope and year of each major phase. A 1985 home with a 2022 full kitchen and bath remodel requires separate documentation for each update.</p>
+      </div>
+      <div class="az-card">
+        <h4><span class="az-icon">&#9670;</span> Casitas &amp; Guest Houses</h4>
+        <p>Detached living areas need configuration details: separate entrance, kitchen, bathroom, permit status, and square footage. UAD 3.6 triggers an additional section for accessory dwelling units automatically &mdash; the appraiser needs the facts to fill it.</p>
+      </div>
+      <div class="az-card">
+        <h4><span class="az-icon">&#9670;</span> Golf Course Properties</h4>
+        <p>Distinguish between golf course frontage and golf course views. Document the specific relationship to the course and whether membership is mandatory, optional, or included. These are separate data points in the new report.</p>
+      </div>
+      <div class="az-card">
+        <h4><span class="az-icon">&#9670;</span> Solar Systems</h4>
+        <p>Document whether owned or leased, system size in kW, installation date, and any remaining lease terms or transfer requirements. Owned vs. leased solar is treated very differently in the appraisal.</p>
+      </div>
+      <div class="az-card">
+        <h4><span class="az-icon">&#9670;</span> View &amp; Mountain Properties</h4>
+        <p>Mountain views, city-light views, and wash or preserve frontage should be described specifically &mdash; not generically. The new report has structured fields for view type and direction. Describe what the buyer actually sees.</p>
+      </div>
+      <div class="az-card">
+        <h4><span class="az-icon">&#9670;</span> Luxury Materials &amp; Finishes</h4>
+        <p>Specific material descriptions matter more under UAD 3.6. Quartzite vs. granite vs. quartz countertops, wide-plank hardwood vs. engineered wood, travertine vs. porcelain tile &mdash; these are now discrete data fields, not general descriptions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sec-a" id="faq">
+  <div class="wrap">
+    <p class="sec-label">Common Questions</p>
+    <h2>What agents are asking.</h2>
+    <p class="sec-intro">Straight answers &mdash; including what UAD 3.6 improves, not just what it changes.</p>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Could UAD 3.6 affect appraisal turn times?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">During the transition, expect some additional processing time as appraisers work in the new system. The report requires more detailed data collection and documentation. Build buffer into your appraisal contingency deadlines through the end of 2026. Once the industry gains proficiency, office turn times should normalize &mdash; but on-site inspections will be more thorough as a permanent change due to the increased data requirements.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What should I collect from my seller before the inspection?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">At minimum: installation years for major systems (HVAC, roof, water heater, windows), dates and scope of major renovations, specific materials used in updates, permit information for any work done, and energy efficiency features. The Prep Packet Builder above tailors this list based on your property's features. Preparing this in advance &mdash; rather than fielding calls after the inspection &mdash; saves everyone time.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I provide comparable sales or renovation details to the appraiser?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. You can share factual property information, comparable sales the appraiser might not find (off-market, pocket listings, properties whose photos undersell them), and documentation of improvements. You are surfacing local knowledge, not advocating for a value. The appraiser will independently verify and analyze all information provided.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Will the new report give me more useful information?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. The new report is organized by topic, includes more photos inline, and presents the value conclusion, condition rating, and any defects requiring action on a single Summary page. You won't need to cross-reference between the form and separate addenda. For buyer agents, the report is easier to read and more transparent about how the appraiser reached their conclusion.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What is the &ldquo;Defects Requiring Action&rdquo; table?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">A new structured table on page 1 of the report. It lists items the appraiser flags as requiring repair, inspection, or testing &mdash; with location, description, recommended action, and estimated cost to repair. If populated, the value is reported as &ldquo;Subject to Repair&rdquo; and the lender will likely require those items be addressed before funding. Both listing and buyer agents should review this table early.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Could this reduce appraisal-related delays?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Over time, yes. More thorough upfront data collection means fewer revision requests from lenders and fewer follow-up calls from appraisers. Agents who provide detailed MLS data and a property information packet will see the smoothest transitions. The new format also includes a compliance check built into appraisal software, which catches errors before submission.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to conventional loans (Fannie Mae / Freddie Mac)?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. UAD 3.6 is mandatory for all new appraisal reports submitted to the Uniform Collateral Data Portal (UCDP) for Fannie Mae and Freddie Mac loans on or after November 2, 2026. This covers the majority of conventional residential mortgage transactions.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to FHA loans?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">FHA (HUD) has indicated it will transition to the new appraisal reporting standard, but it operates on its own timeline and uses the Electronic Appraisal Delivery (EAD) portal rather than UCDP. The November 2, 2026 deadline applies specifically to Fannie Mae and Freddie Mac. Check with your lender for current FHA appraisal format requirements during the transition period.</div></div></div>
+
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to VA loans?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">VA appraisals are managed through WebLGY and follow VA-specific guidelines. The VA has signaled alignment with the new standard but has not yet published a mandatory adoption date matching the GSE timeline. For VA transactions, confirm with your lender which appraisal format is currently being ordered.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <p class="sec-label">About</p>
+    <h2>We started preparing in 2025.</h2>
+    <div class="about-layout">
+      <div class="about-bio">
+        <div class="about-name"><a href="https://www.laplanteappraisals.com" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:2px solid var(--gold)">Kari Lang</a></div>
+        <div class="about-title">Certified Residential Real Estate Appraiser<br>Green-Certified Appraiser &middot; Associate Member, Appraisal Institute<br>Vice President, Coalition of Arizona Appraisers<br>Board Member, Appraisal Institute &mdash; Phoenix Chapter</div>
+        <ul class="about-evidence">
+          <li>Completed 7-hour CE course on the new UAD 3.6 form</li>
+          <li>Part of the beta testing team for UAD 3.6 appraisal software integration</li>
+          <li>Completed practice and production reports in the new format, including private assignments</li>
+          <li>Delivered 8 brokerage presentations to REALTOR offices on the new appraisal report</li>
+          <li>Currently taking additional software-specific UAD 3.6 training</li>
+          <li>Serving Maricopa, Apache, Navajo, and Pinal Counties</li>
+        </ul>
+        <p class="about-text">We're not waiting for November. LaPlante Appraisals has been training on the new UAD 3.6 standard since it was announced &mdash; running practice reports, beta testing software, and presenting to agent offices across Arizona. When your appraiser is ready on day one, your closing stays on track.</p>
+      </div>
+      <div class="about-sidebar">
+        <div class="about-card">
+          <div class="about-card-label">Brokerage Briefings</div>
+          <p class="about-card-action">Want a 15-minute presentation for your office on what to expect from the new appraisal report?</p>
+          <p style="margin-top:14px"><a href="mailto:laplanteappraisals@gmail.com?subject=UAD%203.6%20Brokerage%20Briefing%20Request&body=Hi%20Kari%2C%0A%0AI%27d%20like%20to%20request%20a%20UAD%203.6%20brokerage%20briefing%20for%20my%20office.%0A%0AName%3A%0ABrokerage%3A%0ABest%20contact%20number%3A" class="btn btn-g" style="width:100%;justify-content:center;font-size:13px">Request a Briefing</a></p>
+          <p class="about-card-note">Available for REALTOR offices and title companies across the Phoenix metro area.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="sec-d cta-sec">
+  <div class="wrap">
+    <p class="sec-label">Get Started</p>
+    <h2>Don't wait until November.</h2>
+    <p class="sec-intro">Build a prep packet for your next listing, or request a briefing for your brokerage.</p>
+    <div class="cta-ctas">
+      <a href="#prep" class="btn btn-gold">Build My Prep Packet</a>
+      <a href="mailto:laplanteappraisals@gmail.com?subject=UAD%203.6%20Question&body=Hi%20Kari%2C%0A%0AI%20have%20a%20question%20about%20UAD%203.6%3A%0A%0A" class="btn btn-out">Email an Appraisal Question</a>
+    </div>
+    <div class="cta-share"><button onclick="sharePage()">Share this page with a colleague</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-inner">
+      <span><a href="https://www.laplanteappraisals.com" target="_blank" rel="noopener">Kari Lang &middot; LaPlante Appraisals</a> &middot; Decide with Confidence</span>
+      <div class="ft-social">
+        <a href="https://www.linkedin.com/in/kari-lang-bb138315/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://www.instagram.com/laplante.appraisals/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61555412185669" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        <a href="https://www.laplanteappraisals.com" target="_blank" rel="noopener">Website</a>
+      </div>
+    </div>
+    <div class="ft-updated" style="margin-top:8px">Last updated: August 2026</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Link copied to clipboard</div>
+
+<script>
+(function(){
+  // COUNTDOWN
+  var deadline = new Date('2026-11-02T00:00:00');
+  var now = new Date();
+  document.getElementById('cd-days').textContent = Math.max(0, Math.ceil((deadline - now) / 864e5));
+
+  // NAV SCROLL
+  var nav = document.getElementById('nav');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){requestAnimationFrame(function(){
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+      ticking = false;
+    });ticking = true;}
+  });
+
+  // SECTION OBSERVER
+  var secs = document.querySelectorAll('[id]');
+  var nlinks = document.querySelectorAll('.nav-link');
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        nlinks.forEach(function(l){l.classList.toggle('active', l.getAttribute('href')==='#'+e.target.id)});
+      }
+    });
+  },{rootMargin:'-40% 0px -55% 0px'});
+  ['changes','quiz','prep','arizona','faq'].forEach(function(id){
+    var el = document.getElementById(id); if(el) obs.observe(el);
+  });
+
+  // MOBILE NAV CLOSE
+  document.querySelectorAll('.nav-link').forEach(function(l){
+    l.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('open')});
+  });
+
+  // COMPARISON TOGGLE
+  window.showCmp = function(n){
+    document.querySelectorAll('.cmp-tab').forEach(function(t,i){t.classList.toggle('active',i===n)});
+    document.querySelectorAll('.cmp-panel').forEach(function(p,i){p.classList.toggle('active',i===n)});
+  };
+
+  // QUIZ (behavior-based)
+  var qs = [
+    {q:"Do you document the approximate year and scope of major renovations in your MLS entries?",
+     opts:[
+       {t:"Always — I include renovation years and scope for every listing",p:3},
+       {t:"Sometimes — I mention renovations but don't always include dates",p:2},
+       {t:"Rarely — I note “updated” without specific years or scope",p:1},
+       {t:"I haven't focused on this before",p:0}
+     ],tip:"UAD 3.6 requires appraisers to document renovation dates and scope. Including this in your MLS entry reduces follow-up calls during the appraisal process.",gap:"Document renovation dates and scope in MLS"},
+    {q:"Do your MLS entries identify specific materials for countertops, flooring, and major system updates?",
+     opts:[
+       {t:"Yes — I list specific materials (e.g., quartzite counters, wide-plank hardwood)",p:3},
+       {t:"Partially — I mention some materials but not consistently across listings",p:2},
+       {t:"No — I typically describe the overall condition rather than specific materials",p:1},
+       {t:"I didn't know material specifics mattered for appraisals",p:0}
+     ],tip:"The new report has discrete data fields for specific materials throughout the property. Detailed MLS data reduces the information your appraiser needs to request from you directly.",gap:"Add specific material descriptions to MLS entries"},
+    {q:"Do you have permits, plans, or contractor records available for major improvements on your listings?",
+     opts:[
+       {t:"Yes — I collect this documentation from sellers as part of listing prep",p:3},
+       {t:"Sometimes — I ask about permits but don't always collect the paperwork",p:2},
+       {t:"Rarely — I rely on the seller to provide this if the appraiser asks",p:1},
+       {t:"This hasn't been part of my listing process",p:0}
+     ],tip:"UAD 3.6 includes fields for permit status and improvement documentation. Having this ready before the inspection prevents delays when the appraiser cannot independently verify an improvement.",gap:"Collect permit and improvement documentation from sellers"},
+    {q:"For properties with casitas, guest houses, or ADUs, can you identify the permit status and configuration?",
+     opts:[
+       {t:"Yes — I verify permit status and document entrance, kitchen, and bath details",p:3},
+       {t:"Partially — I note the structure exists but don't verify permit status",p:2},
+       {t:"No — I list it as a feature without checking configuration details",p:1},
+       {t:"This isn't common in my market area",p:0}
+     ],tip:"The new report triggers a separate ADU/accessory dwelling section when applicable. Permit status, separate entrance, kitchen, and bathroom configuration are all required data points.",gap:"Verify casita/ADU permit status and configuration details"},
+    {q:"Do you prepare a property information packet for the appraiser before or at the inspection?",
+     opts:[
+       {t:"Always — I send a summary of improvements, system ages, and relevant details",p:3},
+       {t:"Sometimes — I share information if the appraiser asks for it",p:2},
+       {t:"Rarely — I let the appraiser work from MLS and their own inspection",p:1},
+       {t:"I didn't know I could provide information to the appraiser",p:0}
+     ],tip:"A prepared property packet is the single most effective thing a listing agent can do to reduce appraisal delays. Under UAD 3.6, the additional data requirements make this preparation even more valuable.",gap:"Prepare a property information packet for each appraisal"}
+  ];
+  var cq=0,scores=[],answered=false;
+
+  function renderQ(){
+    var q=qs[cq];
+    document.getElementById('qpf').style.width=((cq+1)/qs.length*100)+'%';
+    var b=document.getElementById('qbody');
+    b.innerHTML='<div class="qq-num">Question '+(cq+1)+' of '+qs.length+'</div>'+
+      '<div class="qq">'+q.q+'</div><div class="qopts" id="qopts"></div>'+
+      '<div class="qtip" id="qtip">'+q.tip+'</div>'+
+      '<button class="btn btn-g qnext" id="qnext">'+(cq<qs.length-1?'Next Question':'See My Results')+'</button>';
+    b.style.animation='none';b.offsetHeight;b.style.animation='fadeC .3s ease';
+    answered=false;
+    var optsEl=document.getElementById('qopts');
+    q.opts.forEach(function(o,i){
+      var btn=document.createElement('button');
+      btn.className='qopt';btn.textContent=o.t;
+      btn.addEventListener('click',function(){selectA(i)});
+      optsEl.appendChild(btn);
+    });
+    document.getElementById('qnext').addEventListener('click',nextQ);
+  }
+
+  function selectA(i){
+    if(answered)return;answered=true;
+    var q=qs[cq];scores.push({points:q.opts[i].p,gap:q.gap,max:3});
+    var btns=document.querySelectorAll('.qopt');
+    btns.forEach(function(b,idx){
+      b.disabled=true;
+      if(idx===i)b.classList.add('sel');
+      if(idx===0)b.classList.add('best');
+    });
+    document.getElementById('qtip').classList.add('show');
+    document.getElementById('qnext').classList.add('show');
+  }
+
+  function nextQ(){cq++;cq<qs.length?renderQ():showRes()}
+
+  function showRes(){
+    document.getElementById('qpf').style.width='100%';
+    var total=scores.reduce(function(s,v){return s+v.points},0);
+    var max=scores.length*3;
+    var pct=Math.round(total/max*100);
+    var grade,rec;
+    if(pct>=80){grade='Your listings are well-prepared for UAD 3.6.';rec='You\'re already doing the work that makes the transition smooth. Keep it up, and use the Prep Packet Builder below to make sure you\'re covering every detail for each property type.';}
+    else if(pct>=50){grade='Solid foundation — a few areas to strengthen.';rec='You\'re on the right track. The gaps below are common and straightforward to address. The Prep Packet Builder can help you build the habit into your listing workflow.';}
+    else{grade='Time to prepare — and that\'s exactly why this page exists.';rec='Most agents haven\'t had a reason to change their listing prep yet. Start with the Prep Packet Builder below, and consider requesting a brokerage briefing for your office.';}
+    var gaps=scores.filter(function(s){return s.points<2});
+    var gapHtml='';
+    if(gaps.length>0){
+      gapHtml='<div class="qgaps"><strong style="display:block;margin-bottom:8px">Areas to strengthen:</strong><ul>';
+      gaps.forEach(function(g){gapHtml+='<li>'+g.gap+'</li>'});
+      gapHtml+='</ul></div>';
+    }
+    var b=document.getElementById('qbody');
+    b.innerHTML='<div class="qresult"><div class="qscore">'+pct+'%</div>'+
+      '<div class="qscore-pct">Readiness Score</div>'+
+      '<div class="qgrade">'+grade+'</div>'+
+      '<div class="qrec">'+rec+'</div>'+gapHtml+
+      '<a href="#prep" class="btn btn-g">Build My Prep Packet</a><br>'+
+      '<span class="qrestart" id="qrestart">Take it again</span></div>';
+    b.style.animation='none';b.offsetHeight;b.style.animation='fadeC .3s ease';
+    document.getElementById('qrestart').addEventListener('click',function(){cq=0;scores=[];renderQ()});
+  }
+  renderQ();
+
+  // PREP PACKET BUILDER
+  var feats = [
+    {id:'pool',label:'Pool or Spa',items:['Pool type (in-ground, above-ground, lap, infinity)','Year pool installed','Pool equipment age and condition','Fencing and safety barriers','Heated or not — type of heating','Spa: built-in vs. portable']},
+    {id:'casita',label:'Casita / Guest House / ADU',items:['Permit status (permitted, unpermitted, pre-existing non-conforming)','Separate entrance: yes or no','Kitchen present: yes or no','Bathroom(s) present: yes or no','Approximate square footage','Year built or converted','Current use (rental, family, office)']},
+    {id:'solar',label:'Solar System',items:['Owned or leased','System size in kW','Installation date','If leased: remaining lease term and transfer requirements','Inverter warranty status','Monthly production estimate if available']},
+    {id:'remodel',label:'Major Remodel',items:['Year of each major renovation phase','Scope of work for each phase (kitchen, bath, addition, etc.)','Permits pulled: yes or no, permit numbers if available','Contractor name and contact if available','Materials used in renovation','Approximate cost of improvements']},
+    {id:'golf',label:'Golf Course Property',items:['Golf course frontage vs. golf course view (these are different)','Name of the golf course','Membership: mandatory, optional, included, or none','Lot backing directly to course, fairway, tee box, or green','Proximity to clubhouse or amenities']},
+    {id:'views',label:'Mountain / City-Light / Wash Views',items:['Specific view type: mountain, city-light, sunset, wash, preserve','Direction of view (north, south, east, west)','Unobstructable or potentially obstructable','Which rooms have the primary view','Elevation or lot position that creates the view']},
+    {id:'acreage',label:'Acreage (1+ Acres)',items:['Usable acreage vs. total acreage','Irrigation rights or water shares','Agricultural use or exemption','Fencing type, extent, and condition','Access: paved, graded, unimproved','Topography: flat, sloped, wash']},
+    {id:'accessory',label:'Accessory Buildings',items:['Type: workshop, RV garage, barn, storage, sport court','Approximate square footage','Year built','Permit status','Construction type and condition','Utilities connected (electric, water, HVAC)']},
+    {id:'energy',label:'Smart Home / Energy Upgrades',items:['HERS rating or ENERGY STAR certification','Insulation upgrades (where, year, R-value if known)','EV charging station','Smart thermostat, smart lighting, or automation systems','Window pane type (single, dual, triple, Low-E)','Tankless or high-efficiency water heater']},
+    {id:'hvac',label:'Multiple HVAC Systems',items:['Number of HVAC systems','Age and type of each system (split, package, mini-split)','Zones served by each system','Fuel source for each (electric, gas, heat pump)','Year of last service or replacement for each']},
+    {id:'equestrian',label:'Equestrian Improvements',items:['Arena: size, surface material, covered or open','Number of stalls and type (pipe, block, enclosed)','Tack room: size and features','Turnouts: number and size','Wash rack','Water and electrical service to equestrian facilities']}
+  ];
+
+  var baseItems = [
+    {group:'MLS Data Accuracy',items:['Room counts verified and current','Total above-grade finished area confirmed with measurement source','Below-grade finished area documented separately','All updates and renovations listed in MLS with approximate years','Amenities and features completely listed','Property description is complete, current, and accurate']},
+    {group:'System Ages & Details',items:['Year HVAC installed','Year roof installed or last replaced','Year water heater installed','Year windows installed or replaced','Electrical panel: amps and year of last upgrade','Plumbing material (copper, PEX, galvanized, etc.)']},
+    {group:'Interior Materials',items:['Kitchen countertop material','Kitchen cabinet type and condition','Flooring types by room or area','Year of last kitchen update','Year of last bathroom update(s)','Fixture quality level in primary bath']},
+    {group:'Documentation',items:['List of improvements since last sale with dates','Receipts or records for major work','Permit information for renovations or additions',"HOA fee, frequency, and what's included",'Easements, encroachments, or deed restrictions']},
+    {group:'Transaction Context',items:['Special listing conditions (auction, short sale, REO, relocation)','Multiple offer situation documented','Comparable sales the appraiser might not find','Any known title issues or encumbrances','Concessions or seller contributions']}
+  ];
+
+  var activeFeats = {};
+  var featsEl = document.getElementById('pp-feats');
+  feats.forEach(function(f){
+    var btn = document.createElement('button');
+    btn.className = 'pp-feat';
+    btn.textContent = f.label;
+    btn.addEventListener('click', function(){
+      activeFeats[f.id] = !activeFeats[f.id];
+      btn.classList.toggle('on', activeFeats[f.id]);
+      renderChecklist();
+    });
+    featsEl.appendChild(btn);
+  });
+
+  function renderChecklist(){
+    var el = document.getElementById('pp-checklist');
+    var html = '';
+    // Base groups
+    baseItems.forEach(function(g){
+      html += '<div class="ck-group"><div class="ck-title">'+g.group+'</div>';
+      g.items.forEach(function(item,i){
+        var id = 'b_'+g.group.replace(/\W/g,'')+'_'+i;
+        html += '<div class="ck-item"><input type="checkbox" id="'+id+'" class="ck-cb"><label for="'+id+'">'+item+'</label></div>';
+      });
+      html += '</div>';
+    });
+    // Conditional groups
+    feats.forEach(function(f){
+      if(activeFeats[f.id]){
+        html += '<div class="ck-group cond-group vis"><div class="ck-title">'+f.label+'</div>';
+        f.items.forEach(function(item,i){
+          var id = 'f_'+f.id+'_'+i;
+          html += '<div class="ck-item"><input type="checkbox" id="'+id+'" class="ck-cb"><label for="'+id+'">'+item+'</label></div>';
+        });
+        html += '</div>';
+      }
+    });
+    el.innerHTML = html;
+    updateCount();
+    // Bind checkboxes
+    document.querySelectorAll('.ck-cb').forEach(function(cb){
+      cb.addEventListener('change', function(){
+        this.closest('.ck-item').classList.toggle('done', this.checked);
+        updateCount();
+      });
+    });
+  }
+
+  function updateCount(){
+    var all = document.querySelectorAll('.ck-cb');
+    var done = document.querySelectorAll('.ck-cb:checked');
+    document.getElementById('pp-total').textContent = all.length;
+    document.getElementById('pp-done').textContent = done.length;
+  }
+  renderChecklist();
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=this.closest('.faq-item');
+      var wasOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!wasOpen){item.classList.add('open');this.setAttribute('aria-expanded','true');}
+    });
+  });
+
+  // SHARE
+  window.sharePage = function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'UAD 3.6 Agent Resource Center — LaPlante Appraisals',url:url});
+    } else if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){
+        var t=document.getElementById('toast');t.classList.add('show');
+        setTimeout(function(){t.classList.remove('show')},2500);
+      });
+    }
+  };
+
+})();
+</script>
+</body>
+</html>
