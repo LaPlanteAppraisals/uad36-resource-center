@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" type="image/png" href="favicon.png">
 <title>UAD 3.6 Agent Resource Center | LaPlante Appraisals</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Everything Arizona real estate agents need to know about UAD 3.6, the new appraisal report format mandatory November 2, 2026. Readiness quiz, prep packet builder, and FAQ from LaPlante Appraisals.">
+<meta name="description" content="A practical UAD 3.6 resource for Arizona real estate agents: what changes for new Fannie Mae and Freddie Mac appraisal reports submitted to UCDP beginning November 2, 2026, plus a readiness quiz and property-information prep packet.">
 <style>
 :root{
   --ink:#0a0a08;--ink-s:#55554e;--gold:#9a9559;--gold-h:#817c3e;
@@ -102,6 +103,8 @@ input[type="checkbox"]{accent-color:var(--gold)}
 .sec h2{font-size:clamp(24px,3.5vw,34px);font-weight:800;letter-spacing:-.02em;margin-bottom:10px}
 .sec-intro{color:var(--ink-s);font-size:16px;max-width:620px;margin-bottom:32px;line-height:1.6}
 .sec-d .sec-intro{color:rgba(228,227,220,.55)}
+.scope-note{background:var(--gold-f);border:1px solid rgba(154,149,89,.35);border-left:4px solid var(--gold);border-radius:4px;padding:18px 20px;margin:28px 0 0;color:var(--ink-s);font-size:14px;line-height:1.6}
+.scope-note strong{color:var(--ink);font-family:var(--ff)}
 
 /* CARDS GRID */
 .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
@@ -227,7 +230,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
 /* PRINT */
 .print-hdr{display:none}
 @media print{
-  .nav,.hero,#changes,#comparison,#quiz,#arizona,#faq,#about,.cta-sec,footer{display:none!important}
+  .nav,.hero,#whats-changing,#comparison,#readiness-quiz,#arizona-guide,#faq,#about,.cta-sec,footer{display:none!important}
   body{background:#fff;color:#000;font-size:12px}
   .sec{padding:0}.sec-a{background:#fff}
   .print-hdr{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:2px solid #9a9559;margin-bottom:16px}
@@ -277,10 +280,10 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
     </a>
     <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
     <div class="nav-links">
-      <a class="nav-link" href="#changes">What's Changing</a>
-      <a class="nav-link" href="#quiz">Readiness Quiz</a>
+      <a class="nav-link" href="#whats-changing">What's Changing</a>
+      <a class="nav-link" href="#readiness-quiz">Readiness Quiz</a>
       <a class="nav-link" href="#prep">Prep Packet</a>
-      <a class="nav-link" href="#arizona">Arizona Guide</a>
+      <a class="nav-link" href="#arizona-guide">Arizona Guide</a>
       <a class="nav-link" href="#faq">FAQ</a>
     </div>
     <a href="tel:6232959390" class="nav-phone">623-295-9390</a>
@@ -294,8 +297,8 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
     <div class="hero-row">
       <div class="hero-content">
         <h1>Prepare Your Listings for the New Appraisal Report.</h1>
-        <p class="hero-sub">Starting November 2, 2026, appraisal reports submitted for Fannie Mae and Freddie Mac loans must use UAD 3.6. Learn what information appraisers will need, what your seller should prepare, and how to reduce last-minute questions.</p>
-        <p class="hero-note"><strong>Already in production:</strong> UAD 3.6 reports have been accepted since January 2026. The mandatory deadline is November 2, 2026.</p>
+        <p class="hero-sub">Beginning November 2, 2026, all new appraisal reports submitted to the Uniform Collateral Data Portal for Fannie Mae and Freddie Mac loans must use UAD 3.6. Learn what property information may help the appraiser, what your seller can prepare, and how to reduce avoidable follow-up.</p>
+        <p class="hero-note"><strong>Already in broad production:</strong> Lenders have been permitted to submit UAD 3.6 reports since January 26, 2026. The mandate is based on the report's initial UCDP submission date.</p>
         <div class="hero-ctas">
           <a href="#prep" class="btn btn-gold">Build My Prep Packet</a>
           <a href="mailto:laplanteappraisals@gmail.com?subject=UAD%203.6%20Brokerage%20Briefing%20Request&body=Hi%20Kari%2C%0A%0AI%27d%20like%20to%20learn%20about%20a%20UAD%203.6%20brokerage%20briefing%20for%20my%20office.%0A%0AName%3A%0ABrokerage%3A%0ABest%20contact%20number%3A" class="btn btn-out">Request a Brokerage Briefing</a>
@@ -311,24 +314,30 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
 
 <main>
 
+<section class="sec" style="padding-top:36px;padding-bottom:0">
+  <div class="wrap">
+    <div class="scope-note"><strong>Where this applies:</strong> This resource addresses lender appraisal reports submitted to UCDP for loans sold to Fannie Mae or Freddie Mac. It does not change private appraisal reporting for estate, divorce, litigation, or other non-lending assignments. FHA and VA follow their own agency requirements and transition timelines.</div>
+  </div>
+</section>
+
 <!-- WHAT'S CHANGING -->
-<section class="sec" id="changes">
+<section class="sec" id="whats-changing">
   <div class="wrap">
     <p class="sec-label">What's Changing</p>
     <h2>Three things every listing agent should know.</h2>
-    <p class="sec-intro">UAD 3.6 isn't a minor update. It replaces every legacy appraisal form with a single, dynamic report &mdash; and it changes what information your appraiser needs from you.</p>
+    <p class="sec-intro">UAD 3.6 replaces the existing GSE appraisal forms with a single, dynamic Uniform Residential Appraisal Report. It also moves more property information into defined data fields.</p>
     <div class="cgrid">
       <div class="ccard">
         <h3>A Completely New Report Format</h3>
-        <p>The 1004, 1073, 2055, and all legacy forms are being retired. They're replaced by a single dynamic report that adapts to property type &mdash; no more addenda. The layout is different but easier to read: everything organized by topic, more photos, clearer structure.</p>
+        <p>The existing Fannie Mae and Freddie Mac appraisal forms are being replaced by a single dynamic report that adapts to the property and assignment. The new layout organizes information by topic and presents supporting exhibits within the report.</p>
       </div>
       <div class="ccard">
         <h3>More Detailed Property Information</h3>
-        <p>The new report captures more structured information about improvements, condition, materials, energy features, site characteristics, and individual rooms. Much of this detail comes from your MLS listing and your direct communication with the appraiser.</p>
+        <p>The new report captures more structured information about improvements, condition, materials, energy features, site characteristics, and individual rooms. Agents can help by gathering accurate facts from the seller and making relevant documentation available through the appropriate channel.</p>
       </div>
       <div class="ccard">
-        <h3>Better Preparation Means Fewer Delays</h3>
-        <p>Appraisers may need information not consistently available in MLS &mdash; renovation dates, specific materials, system ages, accessory structure details, and energy features. Preparing these details before the inspection reduces follow-up questions and keeps your closing on track.</p>
+        <h3>Preparation Can Reduce Follow-Up</h3>
+        <p>Appraisers may need information not consistently available in public records or MLS &mdash; renovation dates, specific materials, system ages, accessory structure details, and energy features. Having reliable information available can reduce avoidable questions while the appraiser independently verifies the property facts.</p>
       </div>
     </div>
   </div>
@@ -345,7 +354,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
       <button class="cmp-tab" onclick="showCmp(1)">New URAR (UAD 3.6)</button>
     </div>
     <div class="cmp-panel active" id="cmp-0">
-      <div class="cmp-title">Legacy 1004 Form <span class="tag tag-old">Retiring Nov 2026</span></div>
+      <div class="cmp-title">Legacy 1004 Form <span class="tag tag-old">New submissions end Nov 2026</span></div>
       <div class="cmp-rows">
         <div class="cmp-row">Subject &mdash; basic property info, one line</div>
         <div class="cmp-row">Contract &mdash; sale price, date, concessions</div>
@@ -372,17 +381,17 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
         <div class="cmp-row">Sales Comparison &mdash; with structured time adjustments</div>
         <div class="cmp-row">Reconciliation &mdash; narrative + consolidated defects</div>
       </div>
-      <p class="cmp-note">Dynamic format adapts to property type. All photos, exhibits, and commentary inline &mdash; no separate addenda. Sections for ADUs, outbuildings, and other features appear automatically when applicable.</p>
+      <p class="cmp-note">Dynamic format adapts to the property and assignment. Photos, exhibits, and essential commentary are presented in the relevant sections, and additional sections appear when applicable.</p>
     </div>
   </div>
 </section>
 
 <!-- QUIZ -->
-<section class="sec" id="quiz">
+<section class="sec" id="readiness-quiz">
   <div class="wrap">
     <p class="sec-label">Self-Assessment</p>
     <h2>How ready are your listings?</h2>
-    <p class="sec-intro">Five questions about your current listing practices. This isn't trivia &mdash; it's a practical check on how your workflow aligns with what UAD 3.6 requires.</p>
+    <p class="sec-intro">Five questions about how you gather and share property information. This is not a compliance test for agents; it is a practical check on whether your workflow can support the appraiser's expanded reporting needs.</p>
     <div class="qbox" id="qbox">
       <div class="qprog"><div class="qprog-fill" id="qpf"></div></div>
       <div class="qbody" id="qbody"></div>
@@ -400,13 +409,13 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
     </div>
     <p class="sec-label">Appraisal Prep Packet</p>
     <h2>Build a prep packet for your listing.</h2>
-    <p class="sec-intro">Select the features that apply to your property. The checklist below will tailor itself to show exactly what information to gather from your seller and include in MLS.</p>
+    <p class="sec-intro">Select the features that apply to your property. The checklist will identify information to verify with your seller and make available when relevant. Not every item belongs in a public MLS entry.</p>
     <p class="pp-intro">Select all that apply to your listing:</p>
     <div class="pp-features" id="pp-feats"></div>
     <div class="pp-bar">
       <div class="pp-count"><strong id="pp-done">0</strong> of <span id="pp-total">0</span> items ready</div>
       <div class="pp-actions">
-        <button class="pp-print" onclick="window.print()">Print Packet</button>
+        <button class="pp-print" onclick="window.trackCampaignEvent('prep_packet_print');window.print()">Print Packet</button>
       </div>
     </div>
     <div id="pp-checklist"></div>
@@ -414,15 +423,15 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
 </section>
 
 <!-- ARIZONA GUIDE -->
-<section class="sec" id="arizona">
+<section class="sec" id="arizona-guide">
   <div class="wrap">
     <p class="sec-label">Arizona-Specific</p>
-    <h2>What to document in our market.</h2>
-    <p class="sec-intro">These property scenarios are common in Maricopa, Pinal, Apache, and Navajo Counties. Here's what your appraiser will need documented under UAD 3.6.</p>
+    <h2>What to verify in our market.</h2>
+    <p class="sec-intro">These property scenarios are common across Arizona. Here are facts an appraiser may need to research, observe, verify, and report under UAD 3.6.</p>
     <div class="az-grid">
       <div class="az-card">
         <h4><span class="az-icon">&#9670;</span> Scottsdale &amp; Major Remodels</h4>
-        <p>When the effective age differs substantially from the year built due to extensive renovation, document the scope and year of each major phase. A 1985 home with a 2022 full kitchen and bath remodel requires separate documentation for each update.</p>
+        <p>When the effective age differs substantially from the year built due to extensive renovation, document the scope and year of each major phase. For example, separate dates and scope details for a kitchen and bath remodel may help the appraiser report the updates accurately.</p>
       </div>
       <div class="az-card">
         <h4><span class="az-icon">&#9670;</span> Casitas &amp; Guest Houses</h4>
@@ -455,7 +464,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
     <h2>What agents are asking.</h2>
     <p class="sec-intro">Straight answers &mdash; including what UAD 3.6 improves, not just what it changes.</p>
     <div class="faq-list">
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Could UAD 3.6 affect appraisal turn times?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">During the transition, expect some additional processing time as appraisers work in the new system. The report requires more detailed data collection and documentation. Build buffer into your appraisal contingency deadlines through the end of 2026. Once the industry gains proficiency, office turn times should normalize &mdash; but on-site inspections will be more thorough as a permanent change due to the increased data requirements.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Could UAD 3.6 affect appraisal turn times?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Turn times may vary during the transition based on lender, AMC, software, and appraiser readiness. The new report collects more structured information, so agents should confirm transaction timelines with the lender rather than assume the appraisal will follow a legacy-form schedule.</div></div></div>
 
       <div class="faq-item"><button class="faq-q" aria-expanded="false">What should I collect from my seller before the inspection?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">At minimum: installation years for major systems (HVAC, roof, water heater, windows), dates and scope of major renovations, specific materials used in updates, permit information for any work done, and energy efficiency features. The Prep Packet Builder above tailors this list based on your property's features. Preparing this in advance &mdash; rather than fielding calls after the inspection &mdash; saves everyone time.</div></div></div>
 
@@ -463,15 +472,15 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
 
       <div class="faq-item"><button class="faq-q" aria-expanded="false">Will the new report give me more useful information?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. The new report is organized by topic, includes more photos inline, and presents the value conclusion, condition rating, and any defects requiring action on a single Summary page. You won't need to cross-reference between the form and separate addenda. For buyer agents, the report is easier to read and more transparent about how the appraiser reached their conclusion.</div></div></div>
 
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">What is the &ldquo;Defects Requiring Action&rdquo; table?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">A new structured table on page 1 of the report. It lists items the appraiser flags as requiring repair, inspection, or testing &mdash; with location, description, recommended action, and estimated cost to repair. If populated, the value is reported as &ldquo;Subject to Repair&rdquo; and the lender will likely require those items be addressed before funding. Both listing and buyer agents should review this table early.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What is the &ldquo;Defects Requiring Action&rdquo; table?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">The new report includes a structured place to identify observed items that may require repair, inspection, or testing. The report states the appraisal conditions, while the lender determines what must be satisfied for the loan.</div></div></div>
 
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Could this reduce appraisal-related delays?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Over time, yes. More thorough upfront data collection means fewer revision requests from lenders and fewer follow-up calls from appraisers. Agents who provide detailed MLS data and a property information packet will see the smoothest transitions. The new format also includes a compliance check built into appraisal software, which catches errors before submission.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Could this reduce appraisal-related delays?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">It can reduce avoidable follow-up when accurate property information is available early, but no checklist can guarantee a particular turn time or closing outcome. The appraiser remains responsible for independently verifying and analyzing the information used in the report.</div></div></div>
 
       <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to conventional loans (Fannie Mae / Freddie Mac)?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. UAD 3.6 is mandatory for all new appraisal reports submitted to the Uniform Collateral Data Portal (UCDP) for Fannie Mae and Freddie Mac loans on or after November 2, 2026. This covers the majority of conventional residential mortgage transactions.</div></div></div>
 
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to FHA loans?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">FHA (HUD) has indicated it will transition to the new appraisal reporting standard, but it operates on its own timeline and uses the Electronic Appraisal Delivery (EAD) portal rather than UCDP. The November 2, 2026 deadline applies specifically to Fannie Mae and Freddie Mac. Check with your lender for current FHA appraisal format requirements during the transition period.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to FHA loans?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">The November 2, 2026 UCDP mandate described on this page applies to new Fannie Mae and Freddie Mac appraisal submissions. FHA follows HUD requirements and its own delivery process; confirm the current appraisal format with the lender for an FHA transaction.</div></div></div>
 
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to VA loans?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">VA appraisals are managed through WebLGY and follow VA-specific guidelines. The VA has signaled alignment with the new standard but has not yet published a mandatory adoption date matching the GSE timeline. For VA transactions, confirm with your lender which appraisal format is currently being ordered.</div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Does this apply to VA loans?<span class="faq-icon">+</span></button><div class="faq-a"><div class="faq-a-inner">The November 2, 2026 UCDP mandate described on this page does not establish the reporting requirements for VA appraisals. VA follows its own program guidance and delivery process; confirm the current format with the lender for a VA transaction.</div></div></div>
     </div>
   </div>
 </section>
@@ -488,12 +497,11 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
         <ul class="about-evidence">
           <li>Completed 7-hour CE course on the new UAD 3.6 form</li>
           <li>Part of the beta testing team for UAD 3.6 appraisal software integration</li>
-          <li>Completed practice and production reports in the new format, including private assignments</li>
-          <li>Delivered 8 brokerage presentations to REALTOR offices on the new appraisal report</li>
-          <li>Currently taking additional software-specific UAD 3.6 training</li>
-          <li>Serving Maricopa, Apache, Navajo, and Pinal Counties</li>
+          <li>Created sample reports to practice the new data and reporting workflow</li>
+          <li>Delivered UAD 3.6 presentations to REALTOR offices across Arizona</li>
+          <li>Serving Maricopa, Apache, and Navajo Counties</li>
         </ul>
-        <p class="about-text">We're not waiting for November. LaPlante Appraisals has been training on the new UAD 3.6 standard since it was announced &mdash; running practice reports, beta testing software, and presenting to agent offices across Arizona. When your appraiser is ready on day one, your closing stays on track.</p>
+        <p class="about-text">LaPlante Appraisals has prepared for the transition through formal education, software beta testing, sample reports, and presentations to real estate offices. The goal is practical: understand the new reporting structure well enough to communicate clearly with lenders, agents, and property contacts as adoption expands.</p>
       </div>
       <div class="about-sidebar">
         <div class="about-card">
@@ -511,7 +519,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
 <section class="sec-d cta-sec">
   <div class="wrap">
     <p class="sec-label">Get Started</p>
-    <h2>Don't wait until November.</h2>
+    <h2>Prepare before the next appraisal.</h2>
     <p class="sec-intro">Build a prep packet for your next listing, or request a briefing for your brokerage.</p>
     <div class="cta-ctas">
       <a href="#prep" class="btn btn-gold">Build My Prep Packet</a>
@@ -535,6 +543,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
       </div>
     </div>
     <div class="ft-updated" style="margin-top:8px">Last updated: August 2026</div>
+    <p class="ft-updated" style="margin-top:8px">Scope note: UAD 3.6 applies to applicable lender appraisal reports. Private appraisal assignments and FHA/VA reporting follow separate requirements.</p>
   </div>
 </footer>
 
@@ -546,6 +555,28 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
   var deadline = new Date('2026-11-02T00:00:00');
   var now = new Date();
   document.getElementById('cd-days').textContent = Math.max(0, Math.ceil((deadline - now) / 864e5));
+
+  // ANALYTICS HOOKS: compatible with a future connected analytics provider.
+  var campaignParams = new URLSearchParams(window.location.search);
+  window.trackCampaignEvent = function(name, details){
+    var eventData = Object.assign({
+      event: name,
+      source: campaignParams.get('utm_source') || 'direct',
+      medium: campaignParams.get('utm_medium') || 'none',
+      campaign: campaignParams.get('utm_campaign') || 'uad36_september_2026'
+    }, details || {});
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(eventData);
+    if(typeof window.gtag === 'function') window.gtag('event', name, eventData);
+    if(typeof window.va === 'function') window.va('event', {name:name, data:eventData});
+  };
+  window.trackCampaignEvent('resource_page_view');
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function(link){
+    link.addEventListener('click', function(){
+      var isBriefing = this.href.indexOf('Briefing') !== -1;
+      window.trackCampaignEvent(isBriefing ? 'briefing_request_click' : 'email_question_click');
+    });
+  });
 
   // NAV SCROLL
   var nav = document.getElementById('nav');
@@ -567,7 +598,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
       }
     });
   },{rootMargin:'-40% 0px -55% 0px'});
-  ['changes','quiz','prep','arizona','faq'].forEach(function(id){
+  ['whats-changing','readiness-quiz','prep','arizona-guide','faq'].forEach(function(id){
     var el = document.getElementById(id); if(el) obs.observe(el);
   });
 
@@ -584,41 +615,41 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
 
   // QUIZ (behavior-based)
   var qs = [
-    {q:"Do you document the approximate year and scope of major renovations in your MLS entries?",
+    {q:"Do you ask sellers for the approximate year and scope of major renovations?",
      opts:[
-       {t:"Always — I include renovation years and scope for every listing",p:3},
-       {t:"Sometimes — I mention renovations but don't always include dates",p:2},
-       {t:"Rarely — I note “updated” without specific years or scope",p:1},
+       {t:"Always — I gather renovation years and scope during listing preparation",p:3},
+       {t:"Sometimes — I ask, but do not always receive specific dates",p:2},
+       {t:"Rarely — I generally rely on a broad “updated” description",p:1},
        {t:"I haven't focused on this before",p:0}
-     ],tip:"UAD 3.6 requires appraisers to document renovation dates and scope. Including this in your MLS entry reduces follow-up calls during the appraisal process.",gap:"Document renovation dates and scope in MLS"},
-    {q:"Do your MLS entries identify specific materials for countertops, flooring, and major system updates?",
+     ],tip:"UAD 3.6 asks appraisers to report renovation dates and scope when applicable. Reliable seller documentation can reduce avoidable follow-up, whether it is shared in MLS or through another appropriate channel.",gap:"Gather renovation dates and scope from the seller"},
+    {q:"Can you identify specific materials used for countertops, flooring, and major updates?",
      opts:[
-       {t:"Yes — I list specific materials (e.g., quartzite counters, wide-plank hardwood)",p:3},
-       {t:"Partially — I mention some materials but not consistently across listings",p:2},
-       {t:"No — I typically describe the overall condition rather than specific materials",p:1},
+       {t:"Yes — I gather and verify specific material descriptions",p:3},
+       {t:"Partially — I can identify some materials but not consistently",p:2},
+       {t:"No — I typically use a broad condition or update description",p:1},
        {t:"I didn't know material specifics mattered for appraisals",p:0}
-     ],tip:"The new report has discrete data fields for specific materials throughout the property. Detailed MLS data reduces the information your appraiser needs to request from you directly.",gap:"Add specific material descriptions to MLS entries"},
+     ],tip:"The new report contains defined fields for many property materials. Accurate details may be shared in MLS when appropriate or made available with the property information packet.",gap:"Gather and verify specific material descriptions"},
     {q:"Do you have permits, plans, or contractor records available for major improvements on your listings?",
      opts:[
        {t:"Yes — I collect this documentation from sellers as part of listing prep",p:3},
        {t:"Sometimes — I ask about permits but don't always collect the paperwork",p:2},
        {t:"Rarely — I rely on the seller to provide this if the appraiser asks",p:1},
        {t:"This hasn't been part of my listing process",p:0}
-     ],tip:"UAD 3.6 includes fields for permit status and improvement documentation. Having this ready before the inspection prevents delays when the appraiser cannot independently verify an improvement.",gap:"Collect permit and improvement documentation from sellers"},
+     ],tip:"UAD 3.6 includes fields for permit status and improvement documentation. Having this available can reduce follow-up when the appraiser cannot independently verify an improvement.",gap:"Collect permit and improvement documentation from sellers"},
     {q:"For properties with casitas, guest houses, or ADUs, can you identify the permit status and configuration?",
      opts:[
        {t:"Yes — I verify permit status and document entrance, kitchen, and bath details",p:3},
        {t:"Partially — I note the structure exists but don't verify permit status",p:2},
        {t:"No — I list it as a feature without checking configuration details",p:1},
        {t:"This isn't common in my market area",p:0}
-     ],tip:"The new report triggers a separate ADU/accessory dwelling section when applicable. Permit status, separate entrance, kitchen, and bathroom configuration are all required data points.",gap:"Verify casita/ADU permit status and configuration details"},
-    {q:"Do you prepare a property information packet for the appraiser before or at the inspection?",
+     ],tip:"The new report triggers a separate ADU/accessory dwelling section when applicable. The appraiser may need to report permit status, entrance, kitchen, bathroom, size, and configuration details.",gap:"Verify casita/ADU permit status and configuration details"},
+    {q:"Do you prepare a property information summary that can be shared through the lender or appraiser's preferred channel?",
      opts:[
-       {t:"Always — I send a summary of improvements, system ages, and relevant details",p:3},
-       {t:"Sometimes — I share information if the appraiser asks for it",p:2},
-       {t:"Rarely — I let the appraiser work from MLS and their own inspection",p:1},
+       {t:"Always — I prepare a factual summary of improvements, system ages, and relevant documents",p:3},
+       {t:"Sometimes — I organize information when the lender or appraiser requests it",p:2},
+       {t:"Rarely — I rely on public records, MLS, and the appraiser's inspection",p:1},
        {t:"I didn't know I could provide information to the appraiser",p:0}
-     ],tip:"A prepared property packet is the single most effective thing a listing agent can do to reduce appraisal delays. Under UAD 3.6, the additional data requirements make this preparation even more valuable.",gap:"Prepare a property information packet for each appraisal"}
+     ],tip:"A factual property packet can help the appraiser locate and verify information without implying a value or outcome. Follow the lender, AMC, or appraiser's preferred delivery process.",gap:"Prepare a factual property information packet"}
   ];
   var cq=0,scores=[],answered=false;
 
@@ -662,6 +693,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
     var total=scores.reduce(function(s,v){return s+v.points},0);
     var max=scores.length*3;
     var pct=Math.round(total/max*100);
+    window.trackCampaignEvent('readiness_quiz_complete',{score_band:pct>=80?'80_100':pct>=50?'50_79':'0_49'});
     var grade,rec;
     if(pct>=80){grade='Your listings are well-prepared for UAD 3.6.';rec='You\'re already doing the work that makes the transition smooth. Keep it up, and use the Prep Packet Builder below to make sure you\'re covering every detail for each property type.';}
     else if(pct>=50){grade='Solid foundation — a few areas to strengthen.';rec='You\'re on the right track. The gaps below are common and straightforward to address. The Prep Packet Builder can help you build the habit into your listing workflow.';}
@@ -701,7 +733,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
   ];
 
   var baseItems = [
-    {group:'MLS Data Accuracy',items:['Room counts verified and current','Total above-grade finished area confirmed with measurement source','Below-grade finished area documented separately','All updates and renovations listed in MLS with approximate years','Amenities and features completely listed','Property description is complete, current, and accurate']},
+    {group:'Property Information to Verify',items:['Room counts reviewed with the seller','Available measurement or floor-plan source identified','Above-grade and below-grade areas distinguished when known','Updates and renovations summarized with approximate years','Amenities and features described accurately','Conflicting public-record, seller, or listing information flagged']},
     {group:'System Ages & Details',items:['Year HVAC installed','Year roof installed or last replaced','Year water heater installed','Year windows installed or replaced','Electrical panel: amps and year of last upgrade','Plumbing material (copper, PEX, galvanized, etc.)']},
     {group:'Interior Materials',items:['Kitchen countertop material','Kitchen cabinet type and condition','Flooring types by room or area','Year of last kitchen update','Year of last bathroom update(s)','Fixture quality level in primary bath']},
     {group:'Documentation',items:['List of improvements since last sale with dates','Receipts or records for major work','Permit information for renovations or additions',"HOA fee, frequency, and what's included",'Easements, encroachments, or deed restrictions']},
@@ -717,6 +749,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
     btn.addEventListener('click', function(){
       activeFeats[f.id] = !activeFeats[f.id];
       btn.classList.toggle('on', activeFeats[f.id]);
+      window.trackCampaignEvent('prep_feature_toggle',{feature:f.id,selected:activeFeats[f.id]});
       renderChecklist();
     });
     featsEl.appendChild(btn);
@@ -778,6 +811,7 @@ footer{background:#060605;color:rgba(228,227,220,.35);padding:28px 0;font-family
 
   // SHARE
   window.sharePage = function(){
+    window.trackCampaignEvent('resource_share_click');
     var url = window.location.href;
     if(navigator.share){
       navigator.share({title:'UAD 3.6 Agent Resource Center — LaPlante Appraisals',url:url});
